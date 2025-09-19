@@ -1,0 +1,58 @@
+/* Global Styles */
+body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background: #f4f7f9; color: #333; line-height: 1.6; }
+h1,h2,h3 { margin:0 0 1rem; }
+
+/* Hero Section */
+.hero { background: linear-gradient(to right, #2c3e50, #34495e); color:#fff; text-align:center; padding:5rem 2rem; min-height:100vh; display:flex; justify-content:center; align-items:center; }
+.floating-card { background: rgba(255,255,255,0.1); padding:2rem; border-radius:15px; box-shadow:0 10px 20px rgba(0,0,0,0.3); animation: float 3s ease-in-out infinite; }
+@keyframes float { 0%,100% {transform:translateY(0);} 50%{transform:translateY(-10px);} }
+.profile-img { width:130px; height:130px; object-fit:cover; border-radius:50%; border:3px solid #fff; margin-bottom:1rem; }
+.hero h1{font-size:2.8rem;} .hero h2{font-weight:300;font-size:1.3rem;margin-bottom:0.5rem;}
+.btn { display:inline-block; background:#e67e22; color:#fff; padding:0.7rem 1.4rem; border-radius:5px; text-decoration:none; font-weight:bold; margin-top:1rem;}
+.btn:hover{background:#d35400; transform:translateY(-2px); transition:0.3s;}
+
+/* Profile Header */
+.profile-header { text-align:center; background:#34495e; color:#fff; padding:3rem 1rem; }
+.profile-header h1{font-size:2.2rem; margin-bottom:0.5rem;}
+.profile-header h2{font-weight:300; font-size:1.2rem;}
+.profile-img-header { width:120px; height:120px; border-radius:50%; margin-bottom:1rem; object-fit:cover; border:3px solid #fff; }
+
+/* Navigation */
+nav { background:#2c3e50; text-align:center; padding:0.7rem; position:sticky; top:0; z-index:1000; }
+nav a { color:#fff; margin:0 15px; text-decoration:none; font-weight:600; }
+nav a:hover{ color:#e67e22; }
+
+/* Cards */
+main{ max-width:1000px; margin:2rem auto; padding:0 1rem; }
+.card { background:#fff; padding:2rem; margin-bottom:2rem; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+h3 { color:#2c3e50; border-bottom:2px solid #eee; padding-bottom:0.5rem; }
+.card p { line-height:1.7; color:#555; }
+
+/* Tables */
+table{ width:100%; border-collapse:collapse; margin-top:1rem; }
+th,td{ padding:10px; border-bottom:1px solid #ddd; }
+th{ background:#f0f0f0; text-align:left; }
+
+/* Forms */
+form { background:#f9f9f9; padding:2rem; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1); }
+form:hover{transform:translateY(-3px); transition:0.3s;}
+.form-group{ margin-bottom:1.5rem; }
+form input, form textarea{ width:100%; padding:12px; margin-top:5px; border:1px solid #ccc; border-radius:6px; font-size:1rem; transition:border 0.3s, box-shadow 0.3s; }
+form input:focus, form textarea:focus{ border-color:#e67e22; box-shadow:0 0 5px rgba(230,126,34,0.5); outline:none; }
+.btn-submit{ display:inline-block; background:#e67e22; color:#fff; padding:0.8rem 1.6rem; border-radius:6px; border:none; font-weight:bold; cursor:pointer; transition:background 0.3s, transform 0.2s;}
+.btn-submit:hover{ background:#d35400; transform:translateY(-2px); }
+
+/* Footer */
+footer{ text-align:center; padding:1rem; background:#2c3e50; color:#fff; margin-top:2rem; }
+
+/* Scroll Fade-In Animation */
+.animate{opacity:0; transform:translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out;}
+.animate.fade-in{ opacity:1; transform:translateY(0); }
+
+/* Back-to-Top Button */
+#back-to-top { position:fixed; bottom:30px; right:30px; background:#e67e22; color:#fff; border:none; padding:0.8rem 1.2rem; border-radius:50%; cursor:pointer; font-size:1.5rem; display:none; box-shadow:0 4px 10px rgba(0,0,0,0.2); transition:background 0.3s, transform 0.2s;}
+#back-to-top:hover{ background:#d35400; transform:translateY(-2px); }
+
+/* Responsive */
+@media(max-width:768px){ .card{padding:1.5rem;} .profile-img,.profile-img-header{width:110px; height:110px;} .btn,.btn-submit{width:100%; text-align:center;} table, th, td{font-size:0.9rem;} }
+@media(max-width:480px){ .hero h1{font-size:1.8rem;} .hero h2{font-size:1rem;} nav a{font-size:0.9rem;} }

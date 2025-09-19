@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kate - Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Profile Header -->
+  <header class="profile-header">
+    <img src="Photo kate 2021.jpg" alt="Kate's Photo" class="profile-img-header">
+    <h1>Kate Maria Francis</h1>
+    <h2>B.Tech Student in Computer Science & Engineering (AIML)</h2>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section id="about" class="card animate">
+      <h3>About Me</h3>
+      <p>
+        Motivated 3rd-year B.Tech student in Computer Science & Engineering (AIML) pursuing an Honours in Cybersecurity. Passionate about problem-solving, scalable web applications, and cross-functional collaboration.
+      </p>
+    </section>
+
+    <section id="education" class="card animate">
+      <h3>Education</h3>
+      <table>
+        <tr>
+          <th>Degree</th>
+          <th>Institution</th>
+          <th>Year</th>
+          <th>Aggregate</th>
+        </tr>
+        <tr>
+          <td>B.Tech in CSE (AIML)</td>
+          <td>Christ University, Bengaluru</td>
+          <td>2023-2027</td>
+          <td>83.17%</td>
+        </tr>
+        <tr>
+          <td>High School</td>
+          <td>Nirmalamatha Central School, Thrissur</td>
+          <td>2019-2022</td>
+          <td>12th: 88.8% | 10th: 94.6%</td>
+        </tr>
+        <tr>
+          <td>Primary & Middle School</td>
+          <td>Indian Central School, Kuwait</td>
+          <td>2009-2019</td>
+          <td>-</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="skills" class="card animate">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li><strong>Languages:</strong> C, Java, Python</li>
+        <li><strong>Web:</strong> HTML, CSS, JavaScript, ReactJS, Django</li>
+        <li><strong>Databases:</strong> Oracle SQL</li>
+        <li><strong>Tools:</strong> Java Swing & AWT, Cisco Packet Tracer, Unity, Nmap, Hashcat, Nessus</li>
+        <li><strong>Core CS:</strong> Data Structures, OOP, OS, Networks, DAA</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="card animate">
+      <h3>Academic Projects</h3>
+      <ol>
+        <li>
+          <strong>Tic-Tac-Toe: AI Game Decision-Making</strong>
+          <p>Implemented with Minimax Algorithm & Alpha-Beta Pruning in C.</p>
+        </li>
+        <li>
+          <strong>Hotel Management System</strong>
+          <p>Room booking system using Java Swing GUI.</p>
+        </li>
+        <li>
+          <strong>Virtual Planetarium</strong>
+          <p>Built an interactive planetarium using Unity.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="experience" class="card animate">
+      <h3>Internship Experience</h3>
+      <p><strong>UI Design & Frontend Developer Intern</strong> | Resolute Enterprises Pvt. Ltd. | Apr-May 2025</p>
+      <ul>
+        <li>Developed Question Bank module with React.js, HTML, CSS, JS.</li>
+        <li>Contributed to UI/UX design, testing, and team collaboration.</li>
+      </ul>
+    </section>
+
+    <section id="certifications" class="card animate">
+      <h3>Certifications</h3>
+      <ul>
+        <li>Networking Basics - Cisco | Mar 2025</li>
+        <li>Operating Systems - Scaler | Feb 2025</li>
+        <li>Cloud Computing (NPTEL, 86%) - Swayam | Jul-Oct 2024</li>
+        <li>Introduction to Data Science - Cisco | Jun 2024</li>
+        <li>AI Fundamentals - Cisco & IBM SkillsBuild | Nov 2024</li>
+      </ul>
+    </section>
+
+    <section id="activities" class="card animate">
+      <h3>Activities</h3>
+      <ul>
+        <li>Volunteer - CSA, Christ University (2023-2025)</li>
+        <li>Volunteer - Christ Incubation Cell (2025)</li>
+        <li>Finalist - Mindscape Hackathon, BNM Institute (Jul 2025)</li>
+        <li>Volunteer - NASA Space Apps Challenge (Aug 2025)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card animate">
+      <h3>Contact Me</h3>
+      <p>Reach out for collaborations or questions.</p>
+      <form>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Your email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Kate Francis | Designed with HTML & CSS</p>
+  </footer>
+
+  <!-- Back-to-Top Button -->
+  <button id="back-to-top">&#8679;</button>
+
+  <!-- JS for Scroll Animations, Smooth Scroll, Back-to-Top -->
+  <script>
+    // Scroll Fade-In
+    const sections = document.querySelectorAll('.animate');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          entry.target.classList.add('fade-in');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    sections.forEach(section => observer.observe(section));
+
+    // Smooth Scroll
+    document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Back-to-Top Button
+    const backToTop = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      backToTop.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
